@@ -21,7 +21,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 
 ### トークン名、メッセージを変数に格納して送信する例
 
-引数を辞書に格納し、urllib.urlencodeしてRunPluginビルトイン関数に受け渡します。
+引数を辞書に格納しurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
 
 <pre>
 name = 'mytoken'
