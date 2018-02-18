@@ -1,5 +1,5 @@
 RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE Notifyハンドラを利用できます。
-以下は、“mytoken”と名前をつけたトークンを用いて、メッセージ“hello”を、LINE Notifyへ送信する簡単な実行例です。
+以下は、 _mytoken_ と名前をつけたトークンを用いて、メッセージ _hello_ を、LINE Notifyへ送信する簡単な実行例です。
 
 <pre>
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&name=mytoken&message=hello)')
@@ -12,17 +12,17 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 LINE Notifyハンドラは以下の引数を使用します。
 引数は省略できません。
 
-|引数名|内容|
-|:---|:---|
-|action|send（固定文字列）|
-|name|トークン名の文字列|
-|message|メッセージの文字列|
+|引数名|内容|その他|
+|:---|:---|:---|
+|action|send（固定文字列）|省略不可|
+|name|トークン名の文字列|省略不可|
+|message|メッセージの文字列|省略不可|
 
 ***
 
-### トークン名、メッセージを変数に格納して送信する例
+### データを変数に格納して送信する例
 
-引数を辞書に格納しurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
+引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
 
 <pre>
 name = 'mytoken'
