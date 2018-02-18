@@ -9,7 +9,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 
 ### API仕様
 
-音声合成ハンドラは以下の引数をサポートします。
+LINE Notifyハンドラは以下の引数を使用します。
 引数は省略できません。
 
 |引数名|内容|
