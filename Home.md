@@ -1,1 +1,9 @@
-Welcome to the script.handler.line.notify wiki!
+##Kodiアドオン：メッセージクライアント
+
+メールやメッセージを受信するためのKodiアドオンです。 Gmail、iCloudメールの受信、および[Kodiful Life](http://kodiful.com)が提供するウェブサービス[《メッセージセンター》](http://kodiful.com/MessageTV/)からのメッセージの受信に対応しています。
+
+####[0.初回起動時の設定](0.初回起動時の設定)
+
+####[1.ホーム画面](1.ホーム画面)
+
+####[2.アドオン設定](2.アドオン設定)
