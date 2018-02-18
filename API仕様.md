@@ -1,5 +1,5 @@
 RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE Notifyハンドラを利用できます。
-以下は、“mytoken”と名前をつけたトークンを用いてメッセージ“hello”をLINE Notify送信する簡単な実行例です。
+以下は、“mytoken”と名前をつけたトークンを用いて、メッセージ“hello”を、LINE Notifyへ送信する簡単な実行例です。
 
 <pre>
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&name=mytoken&message=hello)')
