@@ -14,8 +14,8 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 |引数名|内容|
 |:---|:---|
 |action|send|
-|name|トークン名をURLエンコードしてください|
-|message|メッセージの文字列をURLエンコードしてください|
+|name|トークン名の文字列|
+|message|メッセージの文字列|
 
 ***
 
@@ -30,4 +30,3 @@ values = {'action':'send', 'name':name, 'message':message}
 postdata = urllib.urlencode(values)
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?%s)' % (postdata))
 </pre>
-
