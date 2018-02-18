@@ -1,9 +1,9 @@
-## Kodiアドオン：LINE Notify ハンドラ
+## Kodiアドオン：LINE Notifyハンドラ
 
 LINE Notifyへメッセージを送信するためのKodiアドオンです。
 Kodiアドオンからメッセージを送信し、LINEで受け取ることができます。
 
-RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE Notify ハンドラを利用できます。
+RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE Notifyハンドラを利用できます。
 他のKodiアドオンからの接続方法については[こちら](API仕様)をご覧ください。
 
 事前に[LINE Notifyのマイページ](https://notify-bot.line.me/my/)（LINE IDでのログインが必要）において、パーソナルアクセストークンを発行してください。
