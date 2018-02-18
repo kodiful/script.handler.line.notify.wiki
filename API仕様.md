@@ -24,6 +24,8 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 引数を辞書に格納し、urllib.urlencodeしてRunPluginビルトイン関数に受け渡します。
 
 <pre>
+name = 'mytoken'
+message = 'こんにちは'
 values = {'action':'send', 'name':name, 'message':message}
 postdata = urllib.urlencode(values)
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?%s)' % (postdata))
