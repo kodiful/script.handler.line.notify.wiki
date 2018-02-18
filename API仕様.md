@@ -22,7 +22,7 @@ LINE Notifyハンドラは以下の引数を使用します。
 
 ### データを変数に格納して送信する例
 
-引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトインの引数として記述します。
+引数を辞書に格納してurllib.urlencodeした文字列を、RunPluginビルトイン関数の引数として記述します。
 
 <pre>
 name = 'mytoken'
