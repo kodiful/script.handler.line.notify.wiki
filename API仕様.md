@@ -13,7 +13,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 
 |引数名|内容|
 |:---|:---|
-|action|send|
+|action|send（固定文字列）|
 |name|トークン名の文字列|
 |message|メッセージの文字列|
 
