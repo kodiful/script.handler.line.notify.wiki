@@ -15,7 +15,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 |:---|:---|
 |action|send|
 |name|トークン名をURLエンコードしてください|
-|message|メッセージ文字列をURLエンコードしてください|
+|message|メッセージの文字列をURLエンコードしてください|
 
 ***
 
