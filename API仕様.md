@@ -19,7 +19,7 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 
 ***
 
-### 変数に格納されたメッセージを送信する例
+### トークン名、メッセージを変数に格納して送信する例
 
 引数を辞書に格納し、urllib.urlencodeしてRunPluginビルトイン関数に受け渡します。
 
