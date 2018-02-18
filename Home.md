@@ -6,7 +6,9 @@ KodiアドオンからされたメッセージをLINEで受け取ることがで
 RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE Notify ハンドラを利用できます。
 他のKodiアドオンとの接続については[こちら](API仕様)をご覧ください。
 
-事前に、[LINE Notify](https://notify-bot.line.me)サイトにおいて、送信先のトークンを入手してください。
+事前に、[LINE Notifyのマイページ](https://notify-bot.line.me/my/)（LINE IDでのログインが必要）から送信先のトークンを入手してください。
+
+
 
 #### [0.初回起動時の設定](0.初回起動時の設定)
 
