@@ -9,7 +9,11 @@ xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&
 
 ### API仕様
 
-LINE Notifyハンドラの引数は以下の通りです。
+LINE NotifyハンドラのアドオンIDおよび引数は以下の通りです。
+
+|アドオンID|
+|:---|
+|script.handler.line.notify|
 
 |引数名|内容|その他|
 |:---|:---|:---|
