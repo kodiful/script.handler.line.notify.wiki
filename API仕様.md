@@ -5,8 +5,6 @@ RunPluginビルトイン関数を用いて、他のKodiアドオンからLINE No
 xbmc.executebuiltin('RunPlugin(plugin://script.handler.line.notify/?action=send&name=mytoken&message=hello)')
 </pre>
 
-***
-
 ### API仕様
 
 LINE NotifyハンドラのアドオンIDおよび引数は以下の通りです。
@@ -20,8 +18,6 @@ LINE NotifyハンドラのアドオンIDおよび引数は以下の通りです�
 |action|send（固定文字列）|省略不可|
 |name|トークン名の文字列|省略不可|
 |message|メッセージの文字列|省略不可|
-
-***
 
 ### データを変数に格納して送信する例
 
